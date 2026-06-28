@@ -1,0 +1,60 @@
+
+
+GOUTAM KUMAR
+Vadodara,Gujarat,Indiasuthargautam7777@gmail.com9352968115
+SUMMARY
+A motivated and detail-oriented Electronics and Communication Engineering (EC) student seeking a challenging role in a reputed organization to
+utilize my technical and analytical skills for the growth of the company and my career. Eager to contribute in innovative projects and learn new
+technologies.
+EXPERIENCE
+Adspark Systems
+Embedded Systems Intern
+January 2026 - March 2026Vadodara,Gujarat
+,
+•Worked as an Embedded Systems Intern on IoT and embedded projects involving microcontrollers, sensor interfacing, hardware integration, circuit
+testing, troubleshooting, and firmware development. Gained hands-on experience with NodeMCU/ESP32, Arduino IDE, VS Code, and Proteus.
+PROJECT
+Smart incubator system (IOT)
+Self• github.com/suthargoutam/smart-incubator.git• January 2026 - March 2026
+•Developed a Smart IoT-Based Egg Incubator System using NodeMCU, temperature and humidity sensors, heating control, and cloud monitoring.
+The system continuously monitors temperature and humidity inside the incubator and automatically maintains optimal conditions required for
+egg incubation. Sensor data is uploaded to an IoT platform for real-time monitoring and notifications, helping improve hatching efficiency and
+reducing manual intervention.
+Smart Night Security System using PIR & LDR
+SVIT,Vasad• github.com/suthargoutam/Smart-Night-Security-System-Using-Pir-Ldr.git• August 2025 - November 2025
+•Developed a Smart Night Security System using a PIR sensor, LDR, NodeMCU, and Circuit Digest Cloud. The LDR detects night-time conditions, and
+the PIR sensor detects human movement. When motion is detected during the night, the system generates an alert and sends a real-time
+notification through Circuit Digest Cloud. The project is designed to enhance security by providing automatic night-time intrusion detection and
+remote monitoring.
+Smart Fire Safety System for Cattle
+SVIT,Vasad• github.com/suthargoutam/Smart-Fire-Safety-System-For-Cattle.git• July 2025 - August 2025
+•Developed a Smart Fire Safety System for Cattle Farms using NodeMCU, flame sensor, water pump, servo motors, buzzer, LEDs, and IoT-based
+notifications. The system continuously monitors for fire using a flame sensor. When fire is detected, it automatically activates a water pump for fire
+suppression, sounds a buzzer, turns on warning LEDs, and releases cattle through a servo motor-based mechanism. The system also sends real-
+time alert notifications to the user through a cloud platform, enabling quick response and reducing the risk of animal and property loss.
+Wet, Dry and Metal waste segregation.
+SVIT, Vasad• September 2024 - January 2025
+•Developed an Automatic Wet, Dry and Metal Waste Segregation System using an inductive proximity sensor, IR sensor, raindrop sensor, and
+stepper motor. The inductive proximity sensor detects and separates metal waste, the IR sensor identifies dry waste, and the raindrop sensor
+detects wet waste. Based on sensor inputs, the stepper motor automatically directs the waste into the appropriate collection bin, improving waste
+management efficiency and reducing manual sorting.
+EDUCATION
+BACHELOR OF ENGINEERING (BE)
+SARDAR VALLABHBHAI PATEL INSTITUTE OF TECHNOLOGY VASAD• vasad,Gujarat• 2022 to Present
+•CGPA:7.21.
+SENIOR SECONDARY (XII)
+MAHATMA GANDHI GOVT. SCHOOL SIYANA (JALORE)• 2022
+•Percentage: 80.80%.
+SECONDARY (X)
+MAHATMA GANDHI GOVT. SCHOOL SIYANA (JALORE)• 2020
+•Percentage: 84.33%.
+
+SKILLS
+C, C++
+Python (Basic)
+Arduino, NodeMCU
+Proteus, Arduino IDE, Visual Studio Code (VS Code)
+Git, GitHub(Basic)
+basic PCB(Eagle software),Sensor interfacing(dht11,flame sensor,ir sensor,inductive sensor,ldr,pir sensor)
+English - Basic
+Hindi - Native
